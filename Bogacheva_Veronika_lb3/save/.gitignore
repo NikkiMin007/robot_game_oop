@@ -1,0 +1,24 @@
+@"
+# Папки сборки
+build/
+out/
+cmake-build-*/
+
+# Файлы VS Code и Visual Studio
+.vscode/
+.vs/
+*.user
+*.aps
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# Временные файлы и сохранения
+savegame.txt
+all_project_code*.txt
+*.exe
+*.obj
+*.pdb
+*.ilk
+"@ | Out-File -Encoding utf8 .gitignore
