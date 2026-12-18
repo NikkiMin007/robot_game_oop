@@ -192,7 +192,7 @@ RobotGameSFML_BINARY_DIR:STATIC=C:/Users/bogac/OneDrive/Desktop/Unik/OOP/game_se
 RobotGameSFML_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
-RobotGameSFML_SOURCE_DIR:STATIC=C:/Users/bogac/OneDrive/Desktop/Unik/OOP/game_second
+RobotGameSFML_SOURCE_DIR:STATIC=C:/Users/bogac/OneDrive/Desktop/Unik/OOP/game_second/Bogacheva_Veronika_lb3/robot
 
 
 ########################
@@ -251,7 +251,7 @@ CMAKE_GENERATOR_PLATFORM:INTERNAL=x64
 CMAKE_GENERATOR_TOOLSET:INTERNAL=host=x64
 //Source directory with the top level CMakeLists.txt file for this
 // project
-CMAKE_HOME_DIRECTORY:INTERNAL=C:/Users/bogac/OneDrive/Desktop/Unik/OOP/game_second
+CMAKE_HOME_DIRECTORY:INTERNAL=C:/Users/bogac/OneDrive/Desktop/Unik/OOP/game_second/Bogacheva_Veronika_lb3/robot
 //ADVANCED property for variable: CMAKE_LINKER
 CMAKE_LINKER-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_MODULE_LINKER_FLAGS
