@@ -1,0 +1,9 @@
+# Цвета для SFML: White, Black, Red, Green, Blue, Yellow, Cyan, Magenta, Gray, Brown, Purple
+# Строки с '#' и пустые строки игнорируются
+
+ui_text Red
+status_text White
+normal_cell Green
+hard_cell Brown
+wall_cell Gray
+factory_cell Purple

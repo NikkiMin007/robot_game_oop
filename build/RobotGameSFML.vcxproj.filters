@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\main\main_sfml.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\field\cell.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\field\factory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\field\field.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\game\game_model.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\game\game_controller.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\level\level_generator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\level\endless_level_generator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\level\fixed_level_generator.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\render\sfml_renderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\robot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\ability\attack_around.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\ability\long_range_shot.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\ability\teleport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\ability\heal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\statuses\slow.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\statuses\overload.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\statuses\burn.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\robot\statuses\shield.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\input\input_handler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\save\save_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\game\console_messenger.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\game\console_menu.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\render\visual_style_config.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\bogac\OneDrive\Desktop\Unik\OOP\game_second\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{BEB5C93F-4546-367D-89A3-5B403281B501}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
