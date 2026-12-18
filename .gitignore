@@ -2,11 +2,13 @@
 # Папки сборки
 build/
 out/
+Bogacheva_Veronika_lb3/
 cmake-build-*/
 
 # Файлы VS Code и Visual Studio
 .vscode/
 .vs/
+
 *.user
 *.aps
 *.sln

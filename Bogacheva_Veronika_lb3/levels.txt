@@ -1,4 +1,0 @@
-# width lenght impassable hard enemies factories spawn_rate friends enemy_rank status_bonus
-15 15 20 20 3 1 8 3 1 0.0
-15 15 25 25 5 1 6 2 2 0.15
-15 15 30 30 7 2 5 2 3 0.30
